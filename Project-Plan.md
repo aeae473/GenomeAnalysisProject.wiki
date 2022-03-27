@@ -8,6 +8,8 @@ The questions to be answered are how the genome of durian looks, if there are an
 FALCON will be used to create a genome assembly from the PacBio long reads. This assembly will be further refined using Arrow and corrected in Pilon by using the Illumina short reads. 
 
 ## Software to be used
+The following software will be used to perform the various parts of the project. 
+
 ### Genome assembly
 FALCON, Arrow, Pilon. 
 
