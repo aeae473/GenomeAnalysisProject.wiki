@@ -5,11 +5,13 @@ This project aims to attempt to recreate the results of the article "The draft g
 The questions to be answered are how the genome of durian looks, if there are any up-/downregulations as compared to related species, and if any paleoploidizations can be found as well as how these might relate to function and phylogeny. 
 
 # Type of analysis (to answer these questions, and order of them)
-FALCON will be used to create a genome assembly from the PacBio long reads. This assembly will be further refined using Arrow and corrected in Pilon by using the Illumina short reads. RepeatModeler will then be used to annotate the genome assembly, and Maker will be used for gene prediction. 
+FALCON will be used to create a genome assembly from the PacBio long reads. This assembly will be further refined using Arrow and corrected in Pilon by using the Illumina short reads. RepeatModeler will then be used to annotate the genome assembly, and Maker will be used for gene prediction. Following this the result should be a draft genome for durian available. 
 
 When constructing the transcriptome the RNA-seq reads will have contaminants removed by using trim_galore. Alignment will be done in HiSat. Transcripts will then be created from the resulting alignment using StringTie, where redundancies will also be merged. 
 
 As for the phylogeny analysis, first gene family clustering must be performed, which will be done in OrthoMCL, followed by codon alignment in MUSCLE and further processing in Gblocks. The phylogeny analysis itself will then be performed in BEAST2. 
+
+Synteny between genes will be detected using MCScan and CoGe Comparative Genomics Platform, where Ks rates will be calculated. This is done to be able to detect whole-genome duplications, which can be used to analyze paleoploidization. The gene families previously generated in OrthoMCL can then be used to compare genes between species, followed by BEAST2 to calculate the phylogenetics of these genes. 
 
 ## Software to be used
 The following software will be used to perform the various parts of the project. 
@@ -22,6 +24,9 @@ trim_galore, HiSat, StringTie.
 
 ### Phylogeny analysis
 OrthoMCL, MUSCLE, Gblocks, BEAST2. 
+
+### Synteny and paleoploidization via whole-genome duplication
+MCScan, CoGe Comparative Genomics Platform, OrthoMCL, BEAST2. 
 
 ## Time bottlenecks (and will any analyses be time sensitive)
 
