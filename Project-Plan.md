@@ -9,6 +9,8 @@ FALCON will be used to create a genome assembly from the PacBio long reads. This
 
 When constructing the transcriptome the RNA-seq reads will have contaminants removed by using trim_galore. Alignment will be done in HiSat. Transcripts will then be created from the resulting alignment using StringTie, where redundancies will also be merged. 
 
+As for the phylogeny analysis, first gene family clustering must be performed, which will be done in OrthoMCL, followed by codon alignment in MUSCLE and further processing in Gblocks. The phylogeny analysis itself will then be performed in BEAST2. 
+
 ## Software to be used
 The following software will be used to perform the various parts of the project. 
 
@@ -17,6 +19,9 @@ FALCON, Arrow, Pilon, RepeatModeler, Maker.
 
 ### Transcriptome assembly
 trim_galore, HiSat, StringTie. 
+
+### Phylogeny analysis
+OrthoMCL, MUSCLE, Gblocks, BEAST2. 
 
 ## Time bottlenecks (and will any analyses be time sensitive)
 
