@@ -1,4 +1,5 @@
 # Aim of the project
+This project aims to recreate the results of the article "The draft genome of tropical fruit durian (_Durio zibethinus_)" by Teh et al. [1]
 
 ## Questions to be answered by the research
 
@@ -26,3 +27,6 @@ Folder names and file names will start with numbers so version history can be ea
 Data and code will be kept in separate directories, however they will be organized and named so they are easily accessible from the other and it is easy to understand which ones are associated with each other. The raw data files will not be renamed, however later processed files will have more informative names for clarity's sake. 
 
 Data files will be compressed as the available storage space is limited and many of the data files to be used are quite large. 
+
+# References
+[1] Teh, B., Lim, K., Yong, C. et al. The draft genome of tropical fruit durian (Durio zibethinus). Nat Genet 49, 1633–1641 (2017). https://doi.org/10.1038/ng.3972
