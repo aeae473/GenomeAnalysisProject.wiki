@@ -5,6 +5,7 @@ This project aims to attempt to recreate the results of the article "The draft g
 The questions to be answered are how the genome of durian looks, if there are any up-/downregulations as compared to related species, and if any paleoploidizations can be found as well as how these might relate to function and phylogeny. 
 
 # Type of analysis (to answer these questions, and order of them)
+FALCON will be used to create a genome assembly from the PacBio long reads. This assembly will be further refined using Arrow and corrected in Pilon by using the Illumina short reads. 
 
 ## Software to be used
 
@@ -19,7 +20,7 @@ The questions to be answered are how the genome of durian looks, if there are an
 # Types of data that will be handled
 The durian samples for genomic analysis were collected from fruit stalk tissue from the strain known as Musang King. For the transciptomic analysis more types of samples were used; Musang King fruit arils, Monthong fruit arils, Puang Manee fruit arils, stem, root, and leaf tissues. Validation studies used samples from durian fruit. These tissues were collected at different stages of ripening so any differences between these stages could be observed too. 
 
-Genome was sequenced using PacBio, and a genomic library was created with Illumina. RNA-seq library was also created using Illumina, while the RNA itself was extracted using PureLink RNA mini kit. 
+Genome was sequenced using PacBio (which will be used for the genome assembly), and a genomic library was created with Illumina. RNA-seq library was also created using Illumina, while the RNA itself was extracted using PureLink RNA mini kit. 
 
 ## Space to store the data
 As of now the space required to store the data is not yet known, but special consideration will be taken to this as the project advances and data will be managed as necessary to make efficient use of storage space. 
