@@ -5,7 +5,7 @@ This project aims to attempt to recreate the results of the article "The draft g
 The questions to be answered are how the genome of durian looks, if there are any up-/downregulations as compared to related species, and if any paleoploidizations can be found as well as how these might relate to function and phylogeny. 
 
 # Type of analysis (to answer these questions, and order of them)
-FALCON will be used to create a genome assembly from the PacBio long reads. This assembly will be further refined using Arrow and corrected in Pilon by using the Illumina short reads. 
+FALCON will be used to create a genome assembly from the PacBio long reads. This assembly will be further refined using Arrow and corrected in Pilon by using the Illumina short reads. RepeatModeler will then be used to annotate the genome assembly, and Maker will be used for gene prediction. 
 
 When constructing the transcriptome the RNA-seq reads will have contaminants removed by using trim_galore. Alignment will be done in HiSat. Transcripts will then be created from the resulting alignment using StringTie, where redundancies will also be merged. 
 
@@ -13,7 +13,7 @@ When constructing the transcriptome the RNA-seq reads will have contaminants rem
 The following software will be used to perform the various parts of the project. 
 
 ### Genome assembly
-FALCON, Arrow, Pilon. 
+FALCON, Arrow, Pilon, RepeatModeler, Maker. 
 
 ### Transcriptome assembly
 trim_galore, HiSat, StringTie. 
