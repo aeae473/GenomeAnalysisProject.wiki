@@ -7,11 +7,16 @@ The questions to be answered are how the genome of durian looks, if there are an
 # Type of analysis (to answer these questions, and order of them)
 FALCON will be used to create a genome assembly from the PacBio long reads. This assembly will be further refined using Arrow and corrected in Pilon by using the Illumina short reads. 
 
+When constructing the transcriptome the RNA-seq reads will have contaminants removed by using trim_galore. Alignment will be done in HiSat. Transcripts will then be created from the resulting alignment using StringTie, where redundancies will also be merged. 
+
 ## Software to be used
 The following software will be used to perform the various parts of the project. 
 
 ### Genome assembly
 FALCON, Arrow, Pilon. 
+
+### Transcriptome assembly
+trim_galore, HiSat, StringTie. 
 
 ## Time bottlenecks (and will any analyses be time sensitive)
 
