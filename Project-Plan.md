@@ -31,10 +31,13 @@ MCScan, CoGe Comparative Genomics Platform, OrthoMCL, BEAST2.
 ## Time bottlenecks (and will any analyses be time sensitive)
 
 # Project time frame 
+The project will be running over approximately 2 months, that is until the final presentation deadline on the 18th of May. 
 
 ## Checkpoints for finishing analyses
+The analyses must be completed approximately 1 week before the final presentation is due, to allow for enough time to plan said presentation. 
 
 ## When must all software have finished running so analysis can begin
+The time required for analysis is as of now unknown, but having at least three weeks for this is likely a good idea and thus all software must have finished running ca. 21st of April or at the latest ca. one week later at 28th of April. This leaves ca. 2 - 3 weeks of time left over for analysis. 
 
 # Types of data that will be handled
 The durian samples for genomic analysis were collected from fruit stalk tissue from the strain known as Musang King. For the transciptomic analysis more types of samples were used; Musang King fruit arils, Monthong fruit arils, Puang Manee fruit arils, stem, root, and leaf tissues. Validation studies used samples from durian fruit. These tissues were collected at different stages of ripening so any differences between these stages could be observed too. 
