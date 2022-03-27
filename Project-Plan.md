@@ -1,5 +1,5 @@
 # Aim of the project
-This project aims to recreate the results of the article "The draft genome of tropical fruit durian (_Durio zibethinus_)" by Teh et al. [1] In doing this, the aim is to create a draft genome assembly as well as to perform a transcriptome analysis to observe possible up-/downregulations. Possible paleoploidizations will also be observed and compared to related species to compare function and phylogeny. 
+This project aims to attempt to recreate the results of the article "The draft genome of tropical fruit durian (_Durio zibethinus_)" by Teh et al. [1] In doing this, the aim is to create a draft genome assembly as well as to perform a transcriptome analysis to observe possible up-/downregulations. Possible paleoploidizations will also be observed and compared to related species to compare function and phylogeny. 
 
 ## Questions to be answered by the research
 The questions to be answered are how the genome of durian looks, if there are any up-/downregulations as compared to related species, and if any paleoploidizations can be found as well as how these might relate to function and phylogeny. 
@@ -17,8 +17,12 @@ The questions to be answered are how the genome of durian looks, if there are an
 ## When must all software have finished running so analysis can begin
 
 # Types of data that will be handled
+The durian samples for genomic analysis were collected from fruit stalk tissue from the strain known as Musang King. For the transciptomic analysis more types of samples were used; Musang King fruit arils, Monthong fruit arils, Puang Manee fruit arils, stem, root, and leaf tissues. Validation studies used samples from durian fruit. These tissues were collected at different stages of ripening so any differences between these stages could be observed too. 
+
+Genome was sequenced using PacBio, and a genomic library was created with Illumina. RNA-seq library was also created using Illumina, while the RNA itself was extracted using PureLink RNA mini kit. 
 
 ## Space to store the data
+As of now the space required to store the data is not yet known, but special consideration will be taken to this as the project advances and data will be managed as necessary to make efficient use of storage space. 
 
 # Data organization
 All data documents will have an associated metadata document that explains it in further detail. Folders will in turn also have README documents that explain what goes into them and what they mean. New documents generated during a work session will be placed in a folder specifying what date it was produced so as to easier identify what happened when and to be able to track different version. New versions will also be backed up and kept track of via GitHub repository. 
