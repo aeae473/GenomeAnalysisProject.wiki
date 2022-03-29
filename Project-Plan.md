@@ -5,9 +5,9 @@ This project aims to attempt to recreate the results of the article "The draft g
 The questions to be answered are how the genome of durian looks, if there are any up-/downregulations as compared to related species, and if any paleoploidizations can be found as well as how these might relate to function and phylogeny. 
 
 # Type of analysis 
-FALCON [2] will be used to create a genome assembly from the PacBio long reads. This assembly will be further refined using Arrow and corrected in Pilon [3] by using the Illumina short reads. RepeatModeler [4] will then be used to annotate the genome assembly, and Maker [5] will be used for gene prediction. Following this the result should be a draft genome for durian available. 
+FALCON [2] and CANU [3] will be used to create a genome assembly from the PacBio long reads. This assembly will be further refined using Arrow and corrected in Pilon [4] by using the Illumina short reads. RepeatModeler [5] will then be used to annotate the genome assembly, and Maker [6] will be used for gene prediction. Following this the result should be a draft genome for durian available. 
 
-When constructing the transcriptome the RNA-seq reads will have contaminants removed by using trim_galore [6]. Alignment will be done in HiSat [7]. Transcripts will then be created from the resulting alignment using StringTie [8], where redundancies will also be merged. 
+When constructing the transcriptome the RNA-seq reads will have contaminants removed by using trim_galore [7]. Alignment will be done in HiSat [8]. Transcripts will then be created from the resulting alignment using StringTie [9], where redundancies will also be merged. 
 
 As for the phylogeny analysis, first gene family clustering must be performed, which will be done in OrthoMCL, followed by codon alignment in MUSCLE and further processing in Gblocks. The phylogeny analysis itself will then be performed in BEAST2. 
 
@@ -17,7 +17,7 @@ Synteny between genes will be detected using MCScan and CoGe Comparative Genomic
 The following software will be used to perform the various parts of the project. 
 
 ### Genome assembly
-FALCON, Arrow, Pilon, RepeatModeler, Maker. 
+FALCON, CANU, Arrow, Pilon, RepeatModeler, Maker. 
 
 ### Transcriptome assembly
 trim_galore, HiSat, StringTie. 
@@ -29,6 +29,7 @@ OrthoMCL, MUSCLE, Gblocks, BEAST2.
 MCScan, CoGe Comparative Genomics Platform, OrthoMCL, BEAST2. 
 
 ## Time bottlenecks (and will any analyses be time sensitive)
+CANU has a long run time (ca. 17 hours) which will have to be considered. 
 
 # Project time frame 
 The project will be running over approximately 2 months, that is until the final presentation deadline on the 18th of May. 
@@ -63,14 +64,16 @@ Data files will be compressed as the available storage space is limited and many
 
 [2] Chin, Chen-Shan et al. Phased diploid genome assembly with single-molecule real-time sequencing. Nature methods vol. 13,12, 1050-1054 (2016). https://doi.org/10.1038/nmeth.4035
 
-[3] Walker BJ, Abeel T, Shea T, Priest M, Abouelliel A, Sakthikumar S, et al. Pilon: An Integrated Tool for Comprehensive Microbial Variant Detection and Genome Assembly Improvement. PLoS ONE 9(11): e112963 (2014). https://doi.org/10.1371/journal.pone.0112963
+[3] Koren S, Walenz BP, Berlin K, Miller JR, Bergman NH, Phillippy AM. Canu: scalable and accurate long-read assembly via adaptive k-mer weighting and repeat separation. Advance March 15, (2017). https://doi.org/10.1101/gr.215087.116
 
-[4] Flynn, Jullien M et al. RepeatModeler2 for automated genomic discovery of transposable element families. Proceedings of the National Academy of Sciences of the United States of America vol. 117,17, 9451-9457 (2020). https://doi.org/10.1073/pnas.1921046117
+[4] Walker BJ, Abeel T, Shea T, Priest M, Abouelliel A, Sakthikumar S, et al. Pilon: An Integrated Tool for Comprehensive Microbial Variant Detection and Genome Assembly Improvement. PLoS ONE 9(11): e112963 (2014). https://doi.org/10.1371/journal.pone.0112963
 
-[5] Cantarel, Brandi L et al. MAKER: an easy-to-use annotation pipeline designed for emerging model organism genomes. Genome research vol. 18,1, 188-96 (2008). https://doi.org/10.1101/gr.6743907
+[5] Flynn, Jullien M et al. RepeatModeler2 for automated genomic discovery of transposable element families. Proceedings of the National Academy of Sciences of the United States of America vol. 117,17, 9451-9457 (2020). https://doi.org/10.1073/pnas.1921046117
 
-[6] Krueger F, Trimgalore (2021), GitHub repository, https://github.com/FelixKrueger/TrimGalore
+[6] Cantarel, Brandi L et al. MAKER: an easy-to-use annotation pipeline designed for emerging model organism genomes. Genome research vol. 18,1, 188-96 (2008). https://doi.org/10.1101/gr.6743907
 
-[7] Kim, Daehwan et al. HISAT: a fast spliced aligner with low memory requirements. Nature methods vol. 12,4, 357-60 (2015). https://doi.org/10.1038/nmeth.3317
+[7] Krueger F, Trimgalore (2021), GitHub repository, https://github.com/FelixKrueger/TrimGalore
 
-[8] Pertea, Mihaela et al. StringTie enables improved reconstruction of a transcriptome from RNA-seq reads. Nature biotechnology vol. 33,3, 290-5 (2015). https://doi.org/10.1038/nbt.3122
+[8] Kim, Daehwan et al. HISAT: a fast spliced aligner with low memory requirements. Nature methods vol. 12,4, 357-60 (2015). https://doi.org/10.1038/nmeth.3317
+
+[9] Pertea, Mihaela et al. StringTie enables improved reconstruction of a transcriptome from RNA-seq reads. Nature biotechnology vol. 33,3, 290-5 (2015). https://doi.org/10.1038/nbt.3122
