@@ -61,4 +61,4 @@ Data files will be compressed as the available storage space is limited and many
 # References
 [1] Teh, B., Lim, K., Yong, C. et al. The draft genome of tropical fruit durian (Durio zibethinus). Nat Genet 49, 1633–1641 (2017). https://doi.org/10.1038/ng.3972
 
-[2] Chin, Chen-Shan et al. Phased diploid genome assembly with single-molecule real-time sequencing. Nature methods vol. 13,12, 1050-1054 (2016). doi:10.1038/nmeth.4035
+[2] Chin, Chen-Shan et al. Phased diploid genome assembly with single-molecule real-time sequencing. Nature methods vol. 13,12, 1050-1054 (2016). https://doi.org/10.1038/nmeth.4035
