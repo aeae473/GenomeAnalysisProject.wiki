@@ -9,7 +9,7 @@ FALCON [2] and CANU [3] will be used to create a genome assembly from the PacBio
 
 When constructing the transcriptome the RNA-seq reads will have contaminants removed by using trim_galore [7]. Alignment will be done in HiSat [8]. Transcripts will then be created from the resulting alignment using StringTie [9], where redundancies will also be merged. 
 
-As for the phylogeny analysis, first gene family clustering must be performed, which will be done in OrthoMCL [10], followed by codon alignment in MUSCLE and further processing in Gblocks. The phylogeny analysis itself will then be performed in BEAST2. 
+As for the phylogeny analysis, first gene family clustering must be performed, which will be done in OrthoMCL [10], followed by codon alignment in MUSCLE [11] and further processing in Gblocks. The phylogeny analysis itself will then be performed in BEAST2. 
 
 Synteny between genes will be detected using MCScan and CoGe Comparative Genomics Platform, where Ks rates will be calculated. This is done to be able to detect whole-genome duplications, which can be used to analyze paleoploidization. The gene families previously generated in OrthoMCL can then be used to compare genes between species, followed by BEAST2 to calculate the phylogenetics of these genes. 
 
@@ -79,3 +79,5 @@ Data files will be compressed as the available storage space is limited and many
 [9] Pertea, Mihaela et al. StringTie enables improved reconstruction of a transcriptome from RNA-seq reads. Nature biotechnology vol. 33,3, 290-5 (2015). https://doi.org/10.1038/nbt.3122
 
 [10] Li, Li et al. OrthoMCL: identification of ortholog groups for eukaryotic genomes. Genome research vol. 13,9, 2178-89 (2003). https://doi.org/10.1101/gr.1224503
+
+[11] Edgar, R.C. MUSCLE: a multiple sequence alignment method with reduced time and space complexity. BMC Bioinformatics 5, 113 (2004). https://doi.org/10.1186/1471-2105-5-113
