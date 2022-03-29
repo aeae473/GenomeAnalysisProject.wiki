@@ -44,6 +44,8 @@ The durian samples for genomic analysis were collected from fruit stalk tissue f
 
 Genome was sequenced using PacBio (which will be used for the genome assembly), and a genomic library was created with Illumina. RNA-seq library was also created using Illumina, while the RNA itself was extracted using PureLink RNA mini kit. 
 
+Thus the output from the genome sequencing will be PacBio single-molecule long reads. 
+
 ## Space to store the data
 As of now the space required to store the data is not yet known, but special consideration will be taken to this as the project advances and data will be managed as necessary to make efficient use of storage space. 
 
