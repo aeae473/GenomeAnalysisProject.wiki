@@ -7,7 +7,7 @@ The questions to be answered are how the genome of durian looks, if there are an
 # Type of analysis 
 FALCON [2] will be used to create a genome assembly from the PacBio long reads. This assembly will be further refined using Arrow and corrected in Pilon [3] by using the Illumina short reads. RepeatModeler [4] will then be used to annotate the genome assembly, and Maker [5] will be used for gene prediction. Following this the result should be a draft genome for durian available. 
 
-When constructing the transcriptome the RNA-seq reads will have contaminants removed by using trim_galore. Alignment will be done in HiSat. Transcripts will then be created from the resulting alignment using StringTie, where redundancies will also be merged. 
+When constructing the transcriptome the RNA-seq reads will have contaminants removed by using trim_galore [6]. Alignment will be done in HiSat. Transcripts will then be created from the resulting alignment using StringTie, where redundancies will also be merged. 
 
 As for the phylogeny analysis, first gene family clustering must be performed, which will be done in OrthoMCL, followed by codon alignment in MUSCLE and further processing in Gblocks. The phylogeny analysis itself will then be performed in BEAST2. 
 
@@ -68,3 +68,5 @@ Data files will be compressed as the available storage space is limited and many
 [4] Flynn, Jullien M et al. RepeatModeler2 for automated genomic discovery of transposable element families. Proceedings of the National Academy of Sciences of the United States of America vol. 117,17, 9451-9457 (2020). https://doi.org/10.1073/pnas.1921046117
 
 [5] Cantarel, Brandi L et al. MAKER: an easy-to-use annotation pipeline designed for emerging model organism genomes. Genome research vol. 18,1, 188-96 (2008). https://doi.org/10.1101/gr.6743907
+
+[6] Krueger F, Trimgalore (2021), GitHub repository, https://github.com/FelixKrueger/TrimGalore
