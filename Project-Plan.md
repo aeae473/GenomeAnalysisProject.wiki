@@ -1,5 +1,5 @@
 # Aim of the project
-This project aims to attempt to recreate the results of the article "The draft genome of tropical fruit durian (_Durio zibethinus_)" by Teh et al. [1] In doing this, the aim is to create a draft genome assembly as well as to perform a transcriptome analysis to observe possible up-/downregulations. Possible paleoploidizations will also be observed and compared to related species to compare function and phylogeny. 
+This project aims to attempt to recreate the results of the article "The draft genome of tropical fruit durian (_Durio zibethinus_)" by Teh et al. [1] In doing this, the aim is to create a draft genome assembly as well as to perform a transcriptome analysis to observe possible up-/downregulations between different plant organs and species. Possible paleoploidizations will also be observed and compared to related species to compare function and phylogeny. 
 
 ## Questions to be answered by the research
 The questions to be answered are how the genome of durian looks, if there are any up-/downregulations as compared to related species, and if any paleoploidizations can be found as well as how these might relate to function and phylogeny. 
