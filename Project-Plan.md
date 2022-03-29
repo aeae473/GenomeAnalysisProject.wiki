@@ -9,7 +9,7 @@ FALCON [2] and CANU [3] will be used to create a genome assembly from the PacBio
 
 When constructing the transcriptome the RNA-seq reads will have contaminants removed by using trim_galore [7]. Alignment will be done in HiSat [8]. Transcripts will then be created from the resulting alignment using StringTie [9], where redundancies will also be merged. 
 
-As for the phylogeny analysis, first gene family clustering must be performed, which will be done in OrthoMCL [10], followed by codon alignment in MUSCLE [11] and further processing in Gblocks [12]. The phylogeny analysis itself will then be performed in BEAST2. 
+As for the phylogeny analysis, first gene family clustering must be performed, which will be done in OrthoMCL [10], followed by codon alignment in MUSCLE [11] and further processing in Gblocks [12]. The phylogeny analysis itself will then be performed in BEAST2 [13]. 
 
 Synteny between genes will be detected using MCScan and CoGe Comparative Genomics Platform, where Ks rates will be calculated. This is done to be able to detect whole-genome duplications, which can be used to analyze paleoploidization. The gene families previously generated in OrthoMCL can then be used to compare genes between species, followed by BEAST2 to calculate the phylogenetics of these genes. 
 
@@ -66,7 +66,7 @@ Data files will be compressed as the available storage space is limited and many
 
 [3] Koren S, Walenz BP, Berlin K, Miller JR, Bergman NH, Phillippy AM. Canu: scalable and accurate long-read assembly via adaptive k-mer weighting and repeat separation. Advance March 15, (2017). https://doi.org/10.1101/gr.215087.116
 
-[4] Walker BJ, Abeel T, Shea T, Priest M, Abouelliel A, Sakthikumar S, et al. Pilon: An Integrated Tool for Comprehensive Microbial Variant Detection and Genome Assembly Improvement. PLoS ONE 9(11): e112963 (2014). https://doi.org/10.1371/journal.pone.0112963
+[4] Walker BJ, Abeel T, Shea T, Priest M, Abouelliel A, Sakthikumar S, et al. Pilon: An Integrated Tool for Comprehensive Microbial Variant Detection and Genome Assembly Improvement. PLoS ONE 9,11, (2014). https://doi.org/10.1371/journal.pone.0112963
 
 [5] Flynn, Jullien M et al. RepeatModeler2 for automated genomic discovery of transposable element families. Proceedings of the National Academy of Sciences of the United States of America vol. 117,17, 9451-9457 (2020). https://doi.org/10.1073/pnas.1921046117
 
@@ -83,3 +83,5 @@ Data files will be compressed as the available storage space is limited and many
 [11] Edgar, R.C. MUSCLE: a multiple sequence alignment method with reduced time and space complexity. BMC Bioinformatics 5, 113 (2004). https://doi.org/10.1186/1471-2105-5-113
 
 [12] Castresana J. Selection of Conserved Blocks from Multiple Alignments for Their Use in Phylogenetic Analysis. Molecular Biology and Evolution vol. 17,4, (2000). https://doi.org/10.1093/oxfordjournals.molbev.a026334
+
+[13] Bouckaert, R., Heled, J., Kühnert, D., Vaughan, T., Wu, C-H., Xie, D., Suchard, MA., Rambaut, A., & Drummond, A. J. BEAST 2: A Software Platform for Bayesian Evolutionary Analysis. PLoS Computational Biology, 10,4, (2014). https://doi.org/10.1371/journal.pcbi.1003537
