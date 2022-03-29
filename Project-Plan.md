@@ -28,7 +28,7 @@ OrthoMCL, MUSCLE, Gblocks, BEAST2.
 ### Synteny and paleoploidization via whole-genome duplication
 MCScan, CoGe Comparative Genomics Platform, OrthoMCL, BEAST2. 
 
-## Time bottlenecks (and will any analyses be time sensitive)
+## Time bottlenecks
 CANU has a long run time (ca. 17 hours) which will have to be considered. 
 
 # Project time frame 
