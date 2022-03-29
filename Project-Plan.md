@@ -11,7 +11,7 @@ When constructing the transcriptome the RNA-seq reads will have contaminants rem
 
 As for the phylogeny analysis, first gene family clustering must be performed, which will be done in OrthoMCL [10], followed by codon alignment in MUSCLE [11] and further processing in Gblocks [12]. The phylogeny analysis itself will then be performed in BEAST2 [13]. 
 
-Synteny between genes will be detected using MCScan [14] and CoGe Comparative Genomics Platform, where Ks rates will be calculated. This is done to be able to detect whole-genome duplications, which can be used to analyze paleoploidization. The gene families previously generated in OrthoMCL can then be used to compare genes between species, followed by BEAST2 to calculate the phylogenetics of these genes. 
+Synteny between genes will be detected using MCScan [14] and CoGe Comparative Genomics Platform [15], where Ks rates will be calculated. This is done to be able to detect whole-genome duplications, which can be used to analyze paleoploidization. The gene families previously generated in OrthoMCL can then be used to compare genes between species, followed by BEAST2 to calculate the phylogenetics of these genes. 
 
 ## Software to be used
 The following software will be used to perform the various parts of the project. 
@@ -87,3 +87,5 @@ Data files will be compressed as the available storage space is limited and many
 [13] Bouckaert, R., Heled, J., Kühnert, D., Vaughan, T., Wu, C-H., Xie, D., Suchard, MA., Rambaut, A., & Drummond, A. J. BEAST 2: A Software Platform for Bayesian Evolutionary Analysis. PLoS Computational Biology, 10,4, (2014). https://doi.org/10.1371/journal.pcbi.1003537
 
 [14] Wang, Yupeng et al. MCScanX: a toolkit for detection and evolutionary analysis of gene synteny and collinearity. Nucleic acids research vol. 40,7 (2012). https://doi.org/10.1093/nar/gkr1293
+
+[15] Lyons, Eric et al. Finding and comparing syntenic regions among Arabidopsis and the outgroups papaya, poplar, and grape: CoGe with rosids. Plant physiology vol. 148,4, 1772-81 (2008). https://doi.org/10.1104/pp.108.124867
