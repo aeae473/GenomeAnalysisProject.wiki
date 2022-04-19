@@ -55,7 +55,3 @@ Data files will be compressed as the available storage space is limited and many
 [2] Koren S, Walenz BP, Berlin K, Miller JR, Bergman NH, Phillippy AM. Canu: scalable and accurate long-read assembly via adaptive k-mer weighting and repeat separation. Advance March 15, (2017). https://doi.org/10.1101/gr.215087.116
 
 [3] Walker BJ, Abeel T, Shea T, Priest M, Abouelliel A, Sakthikumar S, et al. Pilon: An Integrated Tool for Comprehensive Microbial Variant Detection and Genome Assembly Improvement. PLoS ONE 9,11, (2014). https://doi.org/10.1371/journal.pone.0112963
-
-[6] Cantarel, Brandi L et al. MAKER: an easy-to-use annotation pipeline designed for emerging model organism genomes. Genome research vol. 18,1, 188-96 (2008). https://doi.org/10.1101/gr.6743907
-
-[7] Krueger F, Trimgalore (2021), GitHub repository, https://github.com/FelixKrueger/TrimGalore
