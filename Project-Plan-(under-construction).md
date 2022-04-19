@@ -1,21 +1,22 @@
 # Aim of the project
-This project aims to attempt to recreate the results of the article "The draft genome of tropical fruit durian (_Durio zibethinus_)" by Teh et al. [1] In doing this, the aim is to create a draft genome assembly as well as to perform a transcriptome analysis to observe possible up-/downregulations between different plant organs and species. Possible paleoploidizations will also be observed and compared to related species to compare function and phylogeny. 
+This project aims to attempt to recreate the results of the article "The draft genome of tropical fruit durian (_Durio zibethinus_)" by Teh et al. [1]. In doing this, the aim is to create a draft genome assembly as well as to perform a transcriptome analysis to observe possible up-/downregulations between different plant organs and species. Possible paleoploidizations will also be observed and compared to related species to compare function and phylogeny. 
 
 ## Questions to be answered by the research
 The questions to be answered are how the genome of durian looks, if there are any up-/downregulations as compared to related species, and if any paleoploidizations can be found as well as how these might relate to function and phylogeny. 
 
 # Type of analysis 
-CANU [3] will be used to create a genome assembly from the PacBio long reads. This assembly will be further corrected in Pilon [4] by using the Illumina short reads. RepeatModeler [5] will then be used to annotate the genome assembly. Following this the result should be a draft genome for durian available. 
+CANU [2] will be used to create a genome assembly from the PacBio long reads. This assembly will be further corrected in Pilon [3] by using the Illumina short reads. RepeatMasker will then be used to annotate the genome assembly. Annotation will also be done in BRAKER. Following this the result should be a draft genome for durian available. 
 
-When constructing the transcriptome the RNA-seq reads will have contaminants removed by using . Alignment will be done in BWA and STAR. 
+When constructing the transcriptome the RNA-seq reads will have contaminants removed by using . Alignment will be done in BWA and STAR, and assembly is done in Trinity. 
 
 ## Software to be used
 The following software will be used to perform the various parts of the project. 
 
 ### Genome assembly
-CANU, Pilon, RepeatModeler. 
+CANU, Pilon, RepeatMasker, BRAKER.
 
 ### Transcriptome assembly 
+BWA, STAR, Trinity. 
 
 ## Time bottlenecks
 CANU has a long run time (ca. 17 hours) which will have to be considered. 
@@ -51,11 +52,9 @@ Data files will be compressed as the available storage space is limited and many
 # References
 [1] Teh, B., Lim, K., Yong, C. et al. The draft genome of tropical fruit durian (Durio zibethinus). Nat Genet 49, 1633–1641 (2017). https://doi.org/10.1038/ng.3972
 
-[3] Koren S, Walenz BP, Berlin K, Miller JR, Bergman NH, Phillippy AM. Canu: scalable and accurate long-read assembly via adaptive k-mer weighting and repeat separation. Advance March 15, (2017). https://doi.org/10.1101/gr.215087.116
+[2] Koren S, Walenz BP, Berlin K, Miller JR, Bergman NH, Phillippy AM. Canu: scalable and accurate long-read assembly via adaptive k-mer weighting and repeat separation. Advance March 15, (2017). https://doi.org/10.1101/gr.215087.116
 
-[4] Walker BJ, Abeel T, Shea T, Priest M, Abouelliel A, Sakthikumar S, et al. Pilon: An Integrated Tool for Comprehensive Microbial Variant Detection and Genome Assembly Improvement. PLoS ONE 9,11, (2014). https://doi.org/10.1371/journal.pone.0112963
-
-[5] Flynn, Jullien M et al. RepeatModeler2 for automated genomic discovery of transposable element families. Proceedings of the National Academy of Sciences of the United States of America vol. 117,17, 9451-9457 (2020). https://doi.org/10.1073/pnas.1921046117
+[3] Walker BJ, Abeel T, Shea T, Priest M, Abouelliel A, Sakthikumar S, et al. Pilon: An Integrated Tool for Comprehensive Microbial Variant Detection and Genome Assembly Improvement. PLoS ONE 9,11, (2014). https://doi.org/10.1371/journal.pone.0112963
 
 [6] Cantarel, Brandi L et al. MAKER: an easy-to-use annotation pipeline designed for emerging model organism genomes. Genome research vol. 18,1, 188-96 (2008). https://doi.org/10.1101/gr.6743907
 
